@@ -1,5 +1,5 @@
-#hello, this is the start of the new thing
- #This is a MadLibs project 
+#hello, this is the start of the new project/quiz
+#This is a MadLibs project 
 #My name: Zephan Moua
 #Who I collaborated with: N/A
 
@@ -43,3 +43,23 @@ else:
     print("Goodbye!")
     
     
+print("This is the second part of the quiz.")
+#Hello
+#My name is Zephan
+#People I worked with: N/A
+
+
+answer = input("Would you like an addition or subtraction problem?")
+
+if answer == "addition":
+    a_number_1 = float(input("What do you want your first number to be? "))
+    a_number_2 = float(input("what do you want your second number to be? "))
+    answer = print("This is the answer to your addition problem:", (a_number_1 + a_number_2))
+
+else:
+    s_number_1 = float(input("What do you want your first number to be? "))
+    s_number_2 = float(input("what do you want your second number to be? "))
+    answer = print("This is the answer to your subtraction problem:", (s_number_1 - s_number_2))
+
+
+print("Thank you for testing my code!")
